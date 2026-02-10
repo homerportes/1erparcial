@@ -39,13 +39,17 @@
 </head>
 <body>
     <div class="container">
-        <h1>🚀 Página con CI/CD</h1>
+        <h1>🚀 Página con CI/CD - Primer Parcial</h1>
         <p>Esta página se despliega automáticamente usando GitHub Actions y Surge.sh</p>
+        <p><strong>Autor:</strong> Homer Portes</p>
         <div class="badge">
             ✅ Integración Continua Activa
         </div>
         <p style="margin-top: 30px; font-size: 0.9em;">
             Cada push a GitHub activa el despliegue automático
+        </p>
+        <p style="margin-top: 20px; font-size: 0.8em; opacity: 0.8;">
+            Última actualización: {{ new Date().toLocaleString() }}
         </p>
     </div>
 </body>
